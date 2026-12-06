@@ -7,7 +7,7 @@ authors:
     given-names: Velizar
 year: 2026
 license: MIT
-repository-code: "REPOSITORY_URL_TO_BE_ADDED"
+repository-code: "https://github.com/vshivarov/MS_FAERS_JADER_immune"
 abstract: >-
   R code for a disease-restricted active-comparator FAERS analysis of
   immune-deficiency phenotypes across multiple sclerosis therapies, JADER
