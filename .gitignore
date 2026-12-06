@@ -1,0 +1,36 @@
+# Raw and processed data
+data/
+cache/
+outputs/
+results/
+derived_data/
+
+# Licensed terminology and mappings
+meddra/
+MedDRA/
+meddra_j/
+MedDRA_J/
+*meddra*mapping*.csv
+*MedDRA*mapping*.csv
+*preferred*term*.csv
+*PT_dictionary*.csv
+
+# R and IDE files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# Credentials and local settings
+.Renviron
+.env
+credentials*
+secrets*
+
+# OS and temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+~$*

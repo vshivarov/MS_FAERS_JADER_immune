@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated manuscript and repository release."
+title: "MS DMT immune-safety FAERS-JADER analysis code"
+type: software
+authors:
+  - family-names: Shivarov
+    given-names: Velizar
+year: 2026
+license: MIT
+repository-code: "REPOSITORY_URL_TO_BE_ADDED"
+abstract: >-
+  R code for a disease-restricted active-comparator FAERS analysis of
+  immune-deficiency phenotypes across multiple sclerosis therapies, JADER
+  external replication, S1P receptor pharmacology and immune-expression
+  modeling, exact drug-label permutation inference, publication figures, and
+  BCPNN shrinkage sensitivity analysis.

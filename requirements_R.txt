@@ -1,0 +1,20 @@
+R >= 4.4.0
+DiAna
+brglm2
+data.table
+dplyr
+forcats
+ggplot2
+ggpubr
+ggsci
+grid
+here
+jsonlite
+MASS
+patchwork
+readr
+remotes
+scales
+stringi
+stringr
+tidyr
